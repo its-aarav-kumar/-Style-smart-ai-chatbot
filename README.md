@@ -13,7 +13,7 @@ A beginner-friendly AI chatbot project built with **HTML, CSS, JavaScript and Re
 
 ## Run in VS Code (no Node.js / npm / Vite required)
 1. Extract the ZIP file.
-2. Open the `Nova-AI-Chatbot` folder in VS Code.
+2. Open the 'AI-Chatbot` folder in VS Code.
 3. Install the **Live Server** extension if it is not already installed.
 4. Right-click `index.html` and choose **Open with Live Server**.
 5. Your browser will open the project (usually at `http://127.0.0.1:5500`).
