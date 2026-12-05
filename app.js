@@ -603,7 +603,7 @@ function App() {
             </div>
 
             <div className="disclaimer">
-              Nova can make mistakes.
+              can make mistakes.
               Verify important information.
               &nbsp;•&nbsp;
               Powered by Gemini API
